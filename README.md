@@ -1,0 +1,48 @@
+# Axiom Dashboard
+
+SaaS dashboard in React and TypeScript with live charts and customers.
+
+**[Open the live site](https://axiom-dashboard-soheil.netlify.app)**
+
+[![Axiom Dashboard](preview.jpg)](https://axiom-dashboard-soheil.netlify.app)
+
+## About
+
+A dark analytics dashboard for a subscription business, built in React and TypeScript from a Figma Community UI kit. The charts are hand-drawn SVG with hover tooltips.
+
+The customers page sorts, filters, searches and pages through accounts, adds new customers and exports a CSV. Settings are saved on the device.
+
+## Features
+
+- Area, bar and heatmap charts in SVG
+- Customer table with sort, search and CSV export
+- Add-customer form
+- Demo sign-in and saved settings
+
+## Built with
+
+React, TypeScript, Vite, SVG charts
+
+## Run it on your computer
+
+There is nothing to install. Serve the folder with any static server, then open the address it prints:
+
+```bash
+npx serve .
+```
+
+This repository holds the finished site that React and TypeScript produced, ready to host. The scripts in it are compiled.
+
+## Files
+
+| | |
+|---|---|
+| `assets/` | built scripts and styles |
+| `av/` | avatars |
+| `index.html` | the page |
+
+## Author
+
+Soheil Sohrabi, web designer and developer in Coventry, UK: [soheilsohrabi.com](https://soheilsohrabi.com)
+
+This is a portfolio project. Shop, booking and account features are demonstrations, and brand names belong to their owners.
